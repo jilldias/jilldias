@@ -104,6 +104,40 @@
 </table>
 
 <br/>
+<!-- PROJETO 02 -->
+<table width="100%">
+  <tr>
+    <td width="100%">
+      <h3>💈 02 — Barbearia Marechal | SaaS & Desenvolvimento Full-Stack</h3>
+      <p>
+        <img src="https://img.shields.io/badge/React-0F172A?style=flat-square&logo=react&logoColor=38BDF8" alt="React"/>
+        <img src="https://img.shields.io/badge/TypeScript-0F172A?style=flat-square&logo=typescript&logoColor=38BDF8" alt="TypeScript"/>
+        <img src="https://img.shields.io/badge/Supabase-0F172A?style=flat-square&logo=supabase&logoColor=38BDF8" alt="Supabase"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-0F172A?style=flat-square&logo=postgresql&logoColor=38BDF8" alt="PostgreSQL"/>
+        <img src="https://img.shields.io/badge/Vite-0F172A?style=flat-square&logo=vite&logoColor=38BDF8" alt="Vite"/>
+        <img src="https://img.shields.io/badge/Vibe_Coding-1E3A8A?style=flat-square&logo=openai&logoColor=white" alt="Vibe Coding"/>
+      </p>
+      <p align="justify">
+        Aplicação SaaS desenvolvida com abordagem Vibe Coding para digitalização e gerenciamento de uma barbearia, integrando interface pública, painel administrativo, autenticação e banco de dados em uma solução funcional publicada em produção, utilizando dados da operação real do estabelecimento:
+      </p>
+      <ul>
+        <li><b>Área do Cliente:</b> interface pública para apresentação da barbearia, consulta de serviços, catálogo de produtos e agendamentos online.</li>
+        <li><b>Painel Administrativo:</b> gerenciamento de agendamentos, clientes, serviços, produtos, estoque, vendas e informações financeiras.</li>
+        <li><b>Backend e Persistência:</b> integração com Supabase e PostgreSQL para gerenciamento dos dados, autenticação com Supabase Auth e armazenamento com Supabase Storage.</li>
+        <li><b>Arquitetura:</b> aplicação SPA organizada por módulos funcionais, baseada no modelo cliente-servidor e em infraestrutura BaaS, com controle de acesso por RLS.</li>
+        <li><b>Vibe Coding:</b> desenvolvimento apoiado por inteligência artificial, com foco na construção iterativa de funcionalidades, integração dos serviços e publicação da aplicação.</li>
+      </ul>
+      <p>
+        <a href="https://barbearia-marechal.acaciojillian.workers.dev/">
+          <img src="https://img.shields.io/badge/Visitar_Aplica%C3%A7%C3%A3o-0F172A?style=for-the-badge&logo=googlechrome&logoColor=38BDF8" alt="Visitar Aplicação"/>
+        </a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 
 ## `04` · Métricas & Atividade no GitHub
 
